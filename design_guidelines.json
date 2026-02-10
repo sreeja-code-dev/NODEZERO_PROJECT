@@ -1,0 +1,133 @@
+{
+  "project_name": "AlphaPath",
+  "design_philosophy": {
+    "theme": "dark",
+    "archetype": "The Neural Command Center",
+    "core_principles": [
+      "Density with Clarity: High information density, but distinct hierarchy.",
+      "The Neural Aesthetic: Visuals should resemble a living, thinking network (nodes, pulses, connections).",
+      "Predictive Tension: Use color to signal risk (Red) vs. resilience (Cyan/Teal).",
+      "Glass & Void: Deep black backgrounds with high-end glass overlays."
+    ]
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Outfit, sans-serif",
+      "body": "Plus Jakarta Sans, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "usage_rules": {
+      "headings": "Use 'Outfit' for all H1-H6. Weight: SemiBold (600) or Bold (700). Tracking: tight.",
+      "body": "Use 'Plus Jakarta Sans' for all UI text. Weight: Regular (400) or Medium (500).",
+      "data_metrics": "Use 'JetBrains Mono' for all numbers, KPIs, and tabular data. This is CRITICAL for the 'Control Tower' feel."
+    },
+    "installation": "Import via Google Fonts in index.css: @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap');"
+  },
+  "colors": {
+    "palette": {
+      "background": {
+        "default": "#09090B",
+        "surface": "#18181B",
+        "surface_highlight": "#27272A"
+      },
+      "primary": {
+        "main": "#22D3EE",
+        "hover": "#06B6D4",
+        "description": "Electric Cyan - Represents 'Flow' and 'Resilience'"
+      },
+      "secondary": {
+        "main": "#A855F7",
+        "description": "Neural Purple - Represents 'AI/Prediction'"
+      },
+      "destructive": {
+        "main": "#EF4444",
+        "description": "Alert Red - Represents 'Disruption/Risk'"
+      },
+      "success": {
+        "main": "#10B981",
+        "description": "Stable Green - Represents 'Optimization'"
+      },
+      "text": {
+        "primary": "#FAFAFA",
+        "secondary": "#A1A1AA",
+        "muted": "#52525B"
+      }
+    },
+    "gradients": {
+      "neural_glow": "linear-gradient(135deg, rgba(34, 211, 238, 0.1) 0%, rgba(168, 85, 247, 0.05) 100%)",
+      "risk_glow": "linear-gradient(135deg, rgba(239, 68, 68, 0.1) 0%, rgba(239, 68, 68, 0.0) 100%)"
+    }
+  },
+  "layout_system": {
+    "grid_strategy": {
+      "dashboard": "Mode B: High Density Grid. Use 'grid-cols-12' with tight 'gap-4'. Every pixel must be utilized.",
+      "landing": "Mode A: The Tetris Grid. Asymmetrical layouts with 'gap-8' to 'gap-12'."
+    },
+    "spacing": {
+      "container_padding": "p-6 md:p-8 lg:p-12",
+      "component_gap": "gap-4"
+    },
+    "border_radius": {
+      "default": "rounded-sm",
+      "buttons": "rounded-md",
+      "cards": "rounded-lg"
+    }
+  },
+  "components": {
+    "cards": {
+      "style": "Glassmorphism or Thin Border",
+      "classes": "bg-zinc-900/50 backdrop-blur-md border border-white/10 shadow-xl"
+    },
+    "buttons": {
+      "primary": "bg-cyan-500 hover:bg-cyan-600 text-black font-semibold shadow-[0_0_15px_rgba(34,211,238,0.4)] transition-all",
+      "secondary": "bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700"
+    },
+    "inputs": {
+      "style": "Flat, dark, high contrast borders",
+      "classes": "bg-zinc-950 border-zinc-800 focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-xl bg-black/40 border border-white/10",
+    "neon_borders": "border border-cyan-500/30 shadow-[0_0_10px_rgba(34,211,238,0.1)]",
+    "grid_background": "bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]"
+  },
+  "media": {
+    "image_urls": {
+      "hero_network": "https://images.unsplash.com/photo-1661756977826-c66970f2a2cb?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "port_operations": "https://images.unsplash.com/photo-1758745791998-11ea5eb5df40?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "warehouse_interior": "https://images.unsplash.com/photo-1739204618173-3e89def7140f?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "logistics_ship": "https://images.unsplash.com/photo-1621697944804-d0a393f7e01a?crop=entropy&cs=srgb&fm=jpg&q=85"
+    },
+    "icons": "Use 'lucide-react' for standard UI icons. Use 'react-icons/bi' (BoxIcons) for specific logistics icons if needed."
+  },
+  "libraries": {
+    "charts": "recharts (for standard analytics)",
+    "3d_network": "react-force-graph-3d (CRITICAL for the 'Neural Map')",
+    "maps": "react-map-gl (optional, for geospatial context)",
+    "animations": "framer-motion"
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALL FONTS FIRST: Add the Google Fonts import to index.css immediately.",
+    "2. SETUP TAILWIND: Update tailwind.config.js to include the custom colors (cyan, zinc, purple) and fonts.",
+    "3. BUILD THE LAYOUT: Create a 'DashboardLayout' component that features a collapsible sidebar and a top bar with glassmorphism.",
+    "4. IMPLEMENT THE MAP: The 'Neural Map' is the centerpiece. Use 'react-force-graph-3d' to visualize nodes (ports, suppliers) and links (routes). Color code them by risk.",
+    "5. DATA DENSITY: Do not waste space. Use compact tables, sparklines, and dense grids for the analytics view.",
+    "6. MOCK DATA: Create a robust 'mockData.js' file with realistic supply chain nodes, routes, and disruption events.",
+    "7. INTERACTIVITY: Every graph node must be clickable to open a 'Node Details' side panel.",
+    "8. USE IMAGES: Use the provided image URLs for the Landing Page hero and for specific 'Node Details' (e.g., showing a photo of the specific port)."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur).",
+    "You MUST NOT apply universal transition. Eg: 'transition: all'. This results in breaking transforms.",
+    "You MUST NOT center align the app container.",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations.",
+    "NEVER use AI assistant Emoji characters for icons.",
+    "Every interaction needs micro-animations - hover states, transitions.",
+    "Use 2-3x more spacing than feels comfortable in the Landing Page, but keep the Dashboard dense.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary."
+  ]
+}
